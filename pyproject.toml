@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snowflake-time"
+version = "1.1.0"
+description = "Snowflake ID <-> timestamp for X/Twitter and Discord, from IDs or URLs"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "IntelIberia" }]
+requires-python = ">=3.9"
+keywords = ["osint", "snowflake", "twitter", "discord", "timestamp"]
+
+[project.scripts]
+snowflake-time = "snowflake_time:main"
+
+[tool.setuptools]
+py-modules = ["snowflake_time"]
